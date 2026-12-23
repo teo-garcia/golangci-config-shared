@@ -8,7 +8,7 @@
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![golangci-lint](https://img.shields.io/badge/golangci--lint-v2-3776AB?logo=go&logoColor=white)](https://golangci-lint.run)
 
-Part of the [@teo-garcia/templates](https://github.com/teo-garcia/templates) ecosystem
+Part of the [@teo-garcia/stack](https://github.com/teo-garcia/stack) ecosystem
 
 </div>
 
